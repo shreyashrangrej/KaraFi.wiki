@@ -1,1 +1,1 @@
-Welcome to the KaraFi wiki!
+Welcome to the KaraFi Home Page of the Wiki
