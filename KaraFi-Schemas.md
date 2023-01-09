@@ -1,4 +1,4 @@
-## User Schema
+## User
 * Schema Name: `User`
 * MongoDB Database Collection Name: `users`
 * Description: Collection of User to use authentication mechanism and role assignment
@@ -9,7 +9,7 @@
 | 2 | lastName | string | string |
 | 3 | email | string | string |
 
-## User Master Schema
+## User Master
 * Schema Name: `User Master`
 * MongoDB Database Collection Name: `usermasters`
 * Description: Contains the Master data and relational data of a user in the KaraFi Application.
