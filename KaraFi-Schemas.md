@@ -1,4 +1,8 @@
+## User Schema
+
 ## User Master Schema
+* Schema Name: User Master
+* MongoDB Database Collection Name: usermasters
 
 | Sr No | Field Name | Type | Required | Unique | Max Length | Min Length | Description
 |----------|----------|----------|----------|----------|----------|----------|----------|
