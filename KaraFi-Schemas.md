@@ -3,8 +3,6 @@
 * MongoDB Database Collection Name: `users`
 * Description: Collection of User to use authentication mechanism and role assignment
 
-<div class="table-wrapper" markdown="block">
-
 | Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | Description
 |----------|----------|:----------:|:----------:|:----------:|:----------:|:----------:|----------|
 | 1 | email | string | :white_check_mark: | ✅ | - | - | Authenticated user's login name and primary email |
@@ -16,8 +14,6 @@
 | 8 | resetPasswordToken | string | ❌ | ✅ | - | - | Reset password token |
 | 9 | resetPasswordExpires | datetime | ❌ | ❌ | - | - | Expiry date of magic URL to reset password |
 | 10 | userMaster | object | :white_check_mark: | ✅ | - | - | Object of master data of the user |
-
-</div>
 
 ## Role
 * Schema Name: `Role`
