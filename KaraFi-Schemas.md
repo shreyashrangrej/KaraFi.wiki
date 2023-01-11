@@ -3,7 +3,7 @@
 * MongoDB Database Collection Name: `users`
 * Description: Collection of User to use authentication mechanism and role assignment
 
-| Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | <div style="width:500px">Description</div> |
+| Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | Description |
 |----------|----------|:----------:|:----------:|:----------:|:----------:|:----------:|----------|
 | 1 | email | string | :white_check_mark: | ✅ | - | - | _Authenticated user's login name and primary email_ |
 | 2 | password | string | :white_check_mark: | ❌ | 8 | 32 | _Login Password for authentication_ |
@@ -20,7 +20,7 @@
 * MongoDB Database Collection Name: `roles`
 * Description: Collection of user roles for authorization in KaraFi
 
-| Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | Description
+| Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | Description |
 |----------|----------|:----------:|:----------:|:----------:|:----------:|:----------:|----------|
 | 1 | name | string | ✅ | ✅ | 0 | 32 | _Name of Role_ |
 | 2 | description | string | ❌ | ❌ | 0 | 256 | _Description of Role_ |
