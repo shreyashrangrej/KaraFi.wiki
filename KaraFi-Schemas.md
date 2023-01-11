@@ -20,11 +20,11 @@
 * MongoDB Database Collection Name: `roles`
 * Description: Collection of user roles for authorization in KaraFi
 
-| Sr No | Field Name | Type | Required | Unique | Max Length | Min Length | Description
-|----------|----------|----------|----------|----------|----------|----------|----------|
-| 1 | firstName | string | string |
-| 2 | lastName | string | string |
-| 3 | email | string | string |
+| Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | Description
+|----------|----------|:----------:|:----------:|:----------:|:----------:|:----------:|----------|
+| 1 | name | string | ✅ | ✅ | 0 | 32 | _Name of Role_ |
+| 2 | description | string | ❌ | ❌ | 0 | 256 | _Description of Role_ |
+| 3 | users | object array | - | - | - | - | _Array of ojects of user collection assigned to the Role_ |
 
 ## User Master
 * Schema Name: `User Master`
