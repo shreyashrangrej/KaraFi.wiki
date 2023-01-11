@@ -3,7 +3,7 @@
 * MongoDB Database Collection Name: `users`
 * Description: Collection of User to use authentication mechanism and role assignment
 
-| Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | Description
+| Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | <div style="width:500px">Description</div> |
 |----------|----------|:----------:|:----------:|:----------:|:----------:|:----------:|----------|
 | 1 | email | string | :white_check_mark: | ✅ | - | - | _Authenticated user's login name and primary email_ |
 | 2 | password | string | :white_check_mark: | ❌ | 8 | 32 | _Login Password for authentication_ |
