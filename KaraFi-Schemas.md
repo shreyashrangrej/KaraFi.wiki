@@ -5,15 +5,15 @@
 
 | Sr No | Field Name | Type | Required | Unique | Min Length | Max Length | Description
 |----------|----------|:----------:|:----------:|:----------:|:----------:|:----------:|----------|
-| 1 | email | string | :white_check_mark: | ✅ | - | - | Authenticated user's login name and primary email |
-| 2 | password | string | :white_check_mark: | ❌ | 8 | 32 | Login Password for authentication |
-| 4 | role | string | :white_check_mark: | ❌ | 0 | 32 | User's role name in KaraFi, user for authorization |
-| 5 | roleId | object | :white_check_mark: | ❌ | - | - | Object of Role assigned to user |
-| 6 | emailVerified | boolean | :white_check_mark: | ❌ | - | - | Boolean to check if the user has email verified |
-| 7 | token | string | ❌  | ✅ | - | - | JWT bearer token for logged in user | 
-| 8 | resetPasswordToken | string | ❌ | ✅ | - | - | Reset password token |
-| 9 | resetPasswordExpires | datetime | ❌ | ❌ | - | - | Expiry date of magic URL to reset password |
-| 10 | userMaster | object | :white_check_mark: | ✅ | - | - | Object of master data of the user |
+| 1 | email | string | :white_check_mark: | ✅ | - | - | _Authenticated user's login name and primary email_ |
+| 2 | password | string | :white_check_mark: | ❌ | 8 | 32 | _Login Password for authentication_ |
+| 4 | role | string | :white_check_mark: | ❌ | 0 | 32 | _User's role name in KaraFi, user for authorization_ |
+| 5 | roleId | object | :white_check_mark: | ❌ | - | - | _Object of Role assigned to user_ |
+| 6 | emailVerified | boolean | :white_check_mark: | ❌ | - | - | _Boolean to check if the user has email verified_ |
+| 7 | token | string | ❌  | ✅ | - | - | _JWT bearer token for logged in user_ | 
+| 8 | resetPasswordToken | string | ❌ | ✅ | - | - | _Reset password token_ |
+| 9 | resetPasswordExpires | datetime | ❌ | ❌ | - | - | _Expiry date of magic URL to reset password_ |
+| 10 | userMaster | object | :white_check_mark: | ✅ | - | - | _Object of master data of the user_ |
 
 ## Role
 * Schema Name: `Role`
